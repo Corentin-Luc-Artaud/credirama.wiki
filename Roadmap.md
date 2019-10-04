@@ -34,7 +34,7 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 - Improve the documentation (automatic documentation of the code, wiki ..)
 
 
-## Future enhancements (short-term development)
+## Future enhancements (long-term development)
 ...
 
 
