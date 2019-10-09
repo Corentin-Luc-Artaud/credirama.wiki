@@ -10,20 +10,15 @@
 See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 
 ## Very urgent 
-- See again how to can we apply our architecture skills on "piloting Kibana", rewriting scenarios
-- Think about data types 
+- See again how to can we apply our architecture skills on "piloting Kibana", rewriting scenarios **done**
+- Define the datatypes and detailed interfaces between components
 
 ## Prioritized roadmap (on a short-term)
 ### System design
 - Define the right system for the MVP
-    -   Define usecase diagram for the MVP
-    -   Define the sequence diagram
-    -   Choose between component / service architecture and define it
-    -   Define the UML Diagrams
-    -   Define datamodel that will be shared between components. 
-        - See [medium article about DataOps](https://medium.com/@eschrock/the-power-of-dataops-5e23da7a3e06) 
-        - Find a framework to define API and Datamodels
-- Choose the technology and justify
+    -   Define userstories for the first delivery *done* [First delivery user stories](https://link.com)
+    -   Define the sequence diagrams
+- Choose the technologies that we will use and justify
 
 ### Set-up the work environment
 - Settup the Kanban, push the issues, setup labels 
@@ -31,7 +26,7 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 - Setup the software factory: Build orchestrator, Binary repository, Static code analyser
 
 ### Implementing 
-- Improve the documentation (automatic documentation of the code, wiki ..)
+- Coding a walking skeleton (from the first interface until Data visualizer)
 
 
 ## Future enhancements (long-term development)
