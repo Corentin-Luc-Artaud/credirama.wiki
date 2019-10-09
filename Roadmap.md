@@ -18,8 +18,9 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 :+1: Define the scope of our system   [Features and scope of our system](https://github.com/Corentin-Luc-Artaud/credirama/blob/master/deliverables/architecture.pdf)  
 :+1: Define userstories (and sizing them) for the first delivery [First delivery user stories](https://github.com/Corentin-Luc-Artaud/credirama/wiki/MVP)  
 :+1: Define the component diagram   [Component diagram](https://github.com/Corentin-Luc-Artaud/credirama/wiki/Component-diagram)  
-- Define the sequence diagram
-- Defining the milestones
+:+1: Defining the plan/milestones [Plan](https://github.com/Corentin-Luc-Artaud/credirama/wiki/Plan)   
+- Define the sequence diagram  
+
 
 ### Setup the work environment
 - Choose the technologies that we will use and justify
