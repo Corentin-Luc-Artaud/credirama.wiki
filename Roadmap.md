@@ -16,7 +16,7 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 ## Prioritized roadmap (on a short-term)
 ### System design
 - Define the right system for the MVP
-    -   Define userstories for the first delivery *done* [First delivery user stories](https://github.com/Corentin-Luc-Artaud/credirama/wiki/MVP)
+    -   Define userstories for the first delivery *done* [First delivery (MVP) user stories](https://github.com/Corentin-Luc-Artaud/credirama/wiki/MVP)
     -   Define the sequence diagrams
 - Choose the technologies that we will use and justify
 
