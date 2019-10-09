@@ -17,6 +17,7 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 ### Getting the requirement and designing the system
 **✓** Define the scope of our system   [Features and scope of our system](https://github.com/Corentin-Luc-Artaud/credirama/blob/master/deliverables/architecture.pdf)  
 **✓** Define userstories (and sizing them) for the first delivery [First delivery user stories](https://github.com/Corentin-Luc-Artaud/credirama/wiki/MVP)  
+**✓** Define the component diagram   [Component diagram](http://linktocomponentdiagram.com)  
 - Define the sequence diagram
 - Defining the milestones
 
