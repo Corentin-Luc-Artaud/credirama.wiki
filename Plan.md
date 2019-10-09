@@ -17,5 +17,3 @@ During the sprint 1, we will work mainly on designing the system and on non-func
 During this sprint, we will try to add new bank features  
 - We will add transactions features (sending and receiving money)
 - We will add some bank manager control (visualizing the customers profiles and accounts)
-- We will add transactions features (sending and receiving money)
-- We will add some bank manager control (visualizing the customers profiles and accounts)
