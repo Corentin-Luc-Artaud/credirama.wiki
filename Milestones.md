@@ -1,4 +1,4 @@
-Pour le MVP, nous avons choisi pour le côté fonctionnel de la banque d’embarquer les US suivantes : 
+Pour le MVP, nous avons choisi pour le côté fonctionnel de la banque d’embarquer les US suivantes: 
 
 En tant que Client potentiel
 Je veux m’inscrire chez CréditRama
