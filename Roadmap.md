@@ -32,4 +32,3 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 ## Future enhancements (long-term development)
 - After the MVP delivery, we are planning to expand the data available for the analyst (to build dashboard and graphics) in order to give him the possibility to generate more visualization content. In the MVP, he'll be able to generate dashboards with the client's personal data, and after that we will add the possibility to visualize bank data (accounts, amounts, intern and external transactions, savings...) that will be available gradually as we develop new bank features for the client.
 
-
