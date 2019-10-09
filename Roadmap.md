@@ -9,26 +9,28 @@
 
 See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 
-## Very urgent 
-- See again how to can we apply our architecture skills on "piloting Kibana", rewriting scenarios **done**
+## Very urgent  
+**✓** See again how to can we apply our architecture skills on "piloting Kibana", rewriting scenarios  
 - Define the datatypes and detailed interfaces between components
 
 ## Prioritized roadmap (on a short-term)
-### System design
-- Define the right system for the MVP
-    -   Define userstories for the first delivery *done* [First delivery (MVP) user stories](https://github.com/Corentin-Luc-Artaud/credirama/wiki/MVP)
-    -   Define the sequence diagrams
-- Choose the technologies that we will use and justify
+### Getting the requirement and designing the system
+**✓** Define the scope of our system   [Features and scope of our system](https://github.com/Corentin-Luc-Artaud/credirama/blob/master/deliverables/architecture.pdf)  
+**✓** Define userstories (and sizing them) for the first delivery [First delivery user stories](https://github.com/Corentin-Luc-Artaud/credirama/wiki/MVP)  
+- Define the sequence diagram
+- Defining the milestones
 
 ### Setup the work environment
-- Setup the Kanban, push the issues, setup labels 
+- Choose the technologies that we will use and justify
+- Setup the Kanban, define workflows, setting up the labels, issues, 
 - Define the working conventions (naming convention, working with git, code guidelines ..)
 - Setup the software factory: Build orchestrator, Binary repository, Static code analyser
 
-### Implementing 
-- Coding a walking skeleton (from the first interface until Data visualizer)
-
-
+### Implementation
+- Coding a walking skeleton (from the first interface until Data visualizer)  
+- Implementing the components gradually in parallel to the data visualization part.  
+- Creating a generator module to inject data and test our visualization engine.  
+  
 ## Future enhancements (long-term development)
-- After the MVP delivery, we are planning to expand the data available for the analyst (to build dashboard and graphics) in order to give him the possibility to generate more visualization content. In the MVP, he'll be able to generate dashboards with the client's personal data, and after that we will add the possibility to visualize bank data (accounts, amounts, intern and external transactions, savings...) that will be available gradually as we develop new bank features for the client.
+After the MVP delivery, we plan to expand the data available for the analyst (transactions documents). We plan also to give the analyste the possibility to pilot the visualizer in order to create dashboards and saving their configurations for reuse purpose. For the bank, we will add saving account features and more control for the banker.
 
