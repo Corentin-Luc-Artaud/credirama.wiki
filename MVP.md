@@ -36,6 +36,4 @@ Au niveau de l’analyste, le but d’ici le MVP est de permettre à l’analyst
 
 Un exemple de produit minimum pour l’analyste serait de lui permettre de créer un graphique en deux dimensions avec les données de son choix.
 
-Nous allons devoir mettre en place un générateur de données approprié afin de permettre à l’analyste de générer des dashboards riches, variés et cohérents.
 
-A la suite du MVP, nous chercherons à lier cette partie analyste aux transactions (qui se résumeront au MVP à du retrait et du versement dans un ATM) du client à la partie visualisation de l’analyste, ainsi que toutes les autres fonctionnalités bancaires (compte épargne, virement inter et intra-comptes) que nous implémenterons également.
