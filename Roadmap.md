@@ -1,23 +1,23 @@
 # Roadmap
-
+ 
 ## Project key dates
 *   Tuesday, Oct 1st at midnight. Scope definition, main scenarios
 *   Wednesday, Oct 10th at midnight. Component diagram, roadmap
 *   Nov 9th: POC ready, oral defense
 *   February 28th, 2020: final demo, oral defense
 *   March 6th, 2020: delivery of video
-
+:
 See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 
 ## Very urgent  
-**✓** See again how to can we apply our architecture skills on "piloting Kibana", rewriting scenarios  
+:+1: See again how to can we apply our architecture skills on "piloting Kibana", rewriting scenarios  
 - Define the datatypes and detailed interfaces between components
 
 ## Prioritized roadmap (on a short-term)
 ### Getting the requirement and designing the system
-**✓** Define the scope of our system   [Features and scope of our system](https://github.com/Corentin-Luc-Artaud/credirama/blob/master/deliverables/architecture.pdf)  
-**✓** Define userstories (and sizing them) for the first delivery [First delivery user stories](https://github.com/Corentin-Luc-Artaud/credirama/wiki/MVP)  
-**✓** Define the component diagram   [Component diagram](http://linktocomponentdiagram.com)  
+:+1: Define the scope of our system   [Features and scope of our system](https://github.com/Corentin-Luc-Artaud/credirama/blob/master/deliverables/architecture.pdf)  
+:+1: Define userstories (and sizing them) for the first delivery [First delivery user stories](https://github.com/Corentin-Luc-Artaud/credirama/wiki/MVP)  
+:+1: Define the component diagram   [Component diagram](https://github.com/Corentin-Luc-Artaud/credirama/wiki/Component-diagram)  
 - Define the sequence diagram
 - Defining the milestones
 
