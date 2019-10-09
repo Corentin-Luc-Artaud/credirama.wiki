@@ -27,6 +27,7 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 
 ### Implementing 
 - Coding a walking skeleton (from the first interface until Data visualizer)
+- Chosen US can be found in the "Milestones" sidebar
 
 
 ## Future enhancements (long-term development)
