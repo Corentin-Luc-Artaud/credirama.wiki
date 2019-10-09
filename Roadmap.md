@@ -20,8 +20,8 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
     -   Define the sequence diagrams
 - Choose the technologies that we will use and justify
 
-### Set-up the work environment
-- Settup the Kanban, push the issues, setup labels 
+### Setup the work environment
+- Setup the Kanban, push the issues, setup labels 
 - Define the working conventions (naming convention, working with git, code guidelines ..)
 - Setup the software factory: Build orchestrator, Binary repository, Static code analyser
 
