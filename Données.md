@@ -18,3 +18,13 @@
 - revenu/mois
 
 # Comptes
+- n°unique
+- somme
+- client
+
+# Transaction
+- type <[versement, retrait]>
+- n° compte 
+- somme
+- ville
+- pays
