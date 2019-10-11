@@ -12,6 +12,7 @@ See [Project-key-dates](https://github.com/gmolines/AL5A#project-key-dates)
 ## Very urgent  
 :+1: See again how to can we apply our architecture skills on "piloting Kibana", rewriting scenarios  
 - Define the datatypes and detailed interfaces between components
+- Choose 2 transversal scenarios 
 
 ## Prioritized roadmap (on a short-term)
 ### Getting the requirement and designing the system
