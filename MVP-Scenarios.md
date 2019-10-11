@@ -1,4 +1,4 @@
-## Visualisation des profils par l'analyste
+## Scenarios for the POC
 
 **Given** `Bob` wants to be client of `CréditRama`  
 **When** He creates his account by giving personal data  
