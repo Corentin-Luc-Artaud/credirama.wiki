@@ -1,4 +1,4 @@
-## Scenarios for the POC
+## Scenarios for the POC (due date: 08/11/2019)
 
 **Given** `Bob` wants to be client of `CréditRama`  
 **When** He creates his account by giving personal data  
