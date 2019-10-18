@@ -11,7 +11,7 @@ Add the dependencies on the `pom.xml `
         <version>2.11.2</version>
     </dependency>
 
-Create a file named `log4j2.xml` that contains : 
+Create a file named `log4j2.xml` in resources folder. Content : 
 
     <?xml version="1.0" encoding="UTF-8"?>
     <Configuration status="info" name="MyApp">
@@ -58,7 +58,7 @@ import log4j utilities on the java class that will log
 `import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;`
 
-add the logManager  
+add the logManager  ("Main" must be replaced by the name of the class that logs) 
 `private static final Logger logger = LogManager.getLogger("Main");`
 
 example of a log  
