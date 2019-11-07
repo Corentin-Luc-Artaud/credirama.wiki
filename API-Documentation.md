@@ -7,7 +7,7 @@
 - 8081 (Time Service)
   - GET "/"
   - POST "/"
-- 9300 (Analyst Service)
+- 9500 (Analyst Service)
   - GET "/api/healthcheck"
   - GET "/api/visualisations/"
   - POST "/api/visualisations/add"
